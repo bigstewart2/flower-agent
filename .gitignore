@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+used_flowers.json
+*.log
+.DS_Store
+.env
